@@ -1,0 +1,63 @@
+PHISHING EMAIL DETECTION - ANALYSIS REPORT
+================================================
+Emails analyzed: 10
+HIGH risk: 1
+MEDIUM risk: 3
+LOW risk: 6
+
+DETAILED FINDINGS
+------------------------------------------------
+[HIGH] E001 | score 60/100
+From: it-support@example.com
+Subject: Urgent: account action required
+Indicators: urgency_or_threat; credential_request; url_shortener
+
+[LOW] E002 | score 0/100
+From: payroll@example.net
+Subject: Payroll update
+Indicators: No configured indicators matched
+
+[MEDIUM] E003 | score 40/100
+From: ceo-office@example.org
+Subject: Confidential payment request
+Indicators: urgency_or_threat; payment_pressure
+
+[LOW] E004 | score 0/100
+From: news@example.com
+Subject: Weekly community newsletter
+Indicators: No configured indicators matched
+
+[MEDIUM] E005 | score 40/100
+From: security@example.net
+Subject: Final warning: sign in
+Indicators: urgency_or_threat; credential_request
+
+[LOW] E006 | score 20/100
+From: files@example.org
+Subject: Document for review
+Indicators: ip_address_link
+
+[LOW] E007 | score 0/100
+From: service@example.com
+Subject: Updated delivery schedule
+Indicators: No configured indicators matched
+
+[MEDIUM] E008 | score 40/100
+From: billing@example.net
+Subject: Payment overdue
+Indicators: urgency_or_threat; payment_pressure
+
+[LOW] E009 | score 20/100
+From: support@example.org
+Subject: Unexpected file
+Indicators: risky_attachment
+
+[LOW] E010 | score 0/100
+From: colleague@example.com
+Subject: Coffee tomorrow?
+Indicators: No configured indicators matched
+
+IMPORTANT LIMITATION
+This is a rule-based educational prototype. A score is not proof of maliciousness
+or safety. Review messages manually and use layered email security controls.
+The included dataset contains fictional synthetic examples only.

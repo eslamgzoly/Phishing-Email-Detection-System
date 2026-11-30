@@ -1,0 +1,11 @@
+email_id,sender,subject,risk_score,risk_level,indicators
+E001,it-support@example.com,Urgent: account action required,60,HIGH,urgency_or_threat; credential_request; url_shortener
+E002,payroll@example.net,Payroll update,0,LOW,No configured indicators matched
+E003,ceo-office@example.org,Confidential payment request,40,MEDIUM,urgency_or_threat; payment_pressure
+E004,news@example.com,Weekly community newsletter,0,LOW,No configured indicators matched
+E005,security@example.net,Final warning: sign in,40,MEDIUM,urgency_or_threat; credential_request
+E006,files@example.org,Document for review,20,LOW,ip_address_link
+E007,service@example.com,Updated delivery schedule,0,LOW,No configured indicators matched
+E008,billing@example.net,Payment overdue,40,MEDIUM,urgency_or_threat; payment_pressure
+E009,support@example.org,Unexpected file,20,LOW,risky_attachment
+E010,colleague@example.com,Coffee tomorrow?,0,LOW,No configured indicators matched

@@ -1,0 +1,11 @@
+email_id,sender,subject,body
+E001,it-support@example.com,Urgent: account action required,Your mailbox will be suspended. Verify your account password immediately at https://bit.ly/example-login
+E002,payroll@example.net,Payroll update,Please review the attached payroll information. Contact HR through the usual internal portal if you have questions.
+E003,ceo-office@example.org,Confidential payment request,I am in a meeting. Buy gift card codes and send them now. This is urgent.
+E004,news@example.com,Weekly community newsletter,This week's newsletter includes upcoming events and a summary of community news.
+E005,security@example.net,Final warning: sign in,Final warning. Confirm your identity and login credentials within 24 hours or access may be suspended.
+E006,files@example.org,Document for review,Please review the document at https://192.0.2.10/document when convenient.
+E007,service@example.com,Updated delivery schedule,The delivery schedule has changed. The new expected arrival date is Friday.
+E008,billing@example.net,Payment overdue,Payment overdue. Pay immediately by bank transfer to avoid service termination. See invoice attached.
+E009,support@example.org,Unexpected file,Please open report.scr to view the details.
+E010,colleague@example.com,Coffee tomorrow?,Are you free for coffee tomorrow afternoon?

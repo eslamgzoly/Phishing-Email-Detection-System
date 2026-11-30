@@ -1,0 +1,6 @@
+Project: Phishing Email Detection System
+Type: Explainable rule-based Python prototype
+Dependencies: Python standard library only
+Dataset: 10 fictional synthetic email examples
+Tests: 3 unit tests passed during package creation
+Generated outputs: reports/analysis_report.txt and reports/detection_results.csv

@@ -1,0 +1,9 @@
+UNIT TEST RESULTS
+=================
+test_clean_message_is_low ... ok
+test_credential_and_urgent_message_is_high ... ok
+test_payment_pressure_is_detected ... ok
+
+Ran 3 tests
+
+OK
